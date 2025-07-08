@@ -1,0 +1,2 @@
+Today was a very exhausting day. We were first introduced to laser cutting, and 3D printing, listening to our mentors as they spoke. We were introduced to the power tools in the workshop, using the power tools we finished our stamps. We created our rough circut online, along with a CAD model, for 3D printing, using some inspiration and recommendations for our mentors, we created a new design for our digital ball for 3D printing. 
+

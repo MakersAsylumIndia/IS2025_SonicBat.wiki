@@ -4,3 +4,4 @@ Today we worked on the circuit, soldering and code for the bat. We decided to on
 ![PHOTO-2025-07-10-16-18-11](https://github.com/user-attachments/assets/5f27d631-6509-462f-aad4-eefb370b0ddd)
 ![PHOTO-2025-07-10-16-18-11](https://github.com/user-attachments/assets/6bb68386-2eb3-48d2-9795-523b1c5802a7)
 ![PHOTO-2025-07-10-16-18-11](https://github.com/user-attachments/assets/8ef6f149-453c-41f2-b221-c29965332b24)
+<img width="496" height="658" alt="Screenshot 2025-07-10 at 4 21 29 PM" src="https://github.com/user-attachments/assets/7d0eaf90-45b7-4cb2-bb54-f4d277d253de" />
